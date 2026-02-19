@@ -62,7 +62,7 @@ async function sanitizeText() {
 
     try {
         // 2. Send request to FastAPI backend (Raw Text)
-        const response = await fetch("http://127.0.0.1:8000/redact", {
+        const response = await fetch("https://safelens-ai.onrender.com/redact", {
             method: "POST",
             headers: {
                 "Content-Type": "text/plain"
